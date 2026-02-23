@@ -1,0 +1,51 @@
+/** Variable for add color */
+:root {
+    --tm-primary-color: #007bff;
+    --tm-secondary-color: #6c757d;
+    --tm-line-color: #e6e7e7;
+    --tm-success-color: #28a745;
+    --tm-warning-color: #ffc107;
+    --tm-info-color: #17a2b8;
+    --tm-light-color: #f8f9fa;
+    --tm-dark-color: #343a40;
+
+}
+
+/** Modal styles */
+.details-modal-content {
+    background-color: var(--tm-light-color);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.details-modal {
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+.details-modal-content .details-modal .modal-header {
+    border-bottom: 1px solid var(--tm-line-color);
+    padding: 10px 20px;
+}
+
+.details-modal-content .details-modal .modal-header #modal-title {
+    font-size: larger;
+    font-weight: bold;
+}
+
+.details-modal-content .details-modal .modal-header #modal-status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.details-modal-content .details-modal .modal-header .modal-columns {
+    padding: 5px 0;
+}
+
+.message-section p {
+    text-align: justify;
+}
+

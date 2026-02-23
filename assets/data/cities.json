@@ -1,0 +1,2436 @@
+[
+  {
+    "id": 1,
+    "code": "ADD",
+    "name": "Addalachchenai",
+    "longitude": 81.8205,
+    "latitude": 7.2755
+  },
+  {
+    "id": 2,
+    "code": "AGP",
+    "name": "Agarapattana",
+    "longitude": 80.6694,
+    "latitude": 6.9011
+  },
+  {
+    "id": 3,
+    "code": "AHG",
+    "name": "Ahangama",
+    "longitude": 80.3695,
+    "latitude": 6.0025
+  },
+  {
+    "id": 4,
+    "code": "AHU",
+    "name": "Ahungalla",
+    "longitude": 80.0409,
+    "latitude": 6.3133
+  },
+  {
+    "id": 5,
+    "code": "AKP",
+    "name": "Akkaraipattu",
+    "longitude": 81.8498,
+    "latitude": 7.2194
+  },
+  {
+    "id": 6,
+    "code": "AKM",
+    "name": "Akmeemana",
+    "longitude": 80.2962,
+    "latitude": 6.0836
+  },
+  {
+    "id": 7,
+    "code": "AKR",
+    "name": "Akurana",
+    "longitude": 80.6172,
+    "latitude": 7.3650
+  },
+  {
+    "id": 9,
+    "code": "AKS",
+    "name": "Akurassa",
+    "longitude": 80.4833,
+    "latitude": 6.1000
+  },
+  { 
+    "id": 10,
+    "code": "ALT",
+    "name": "Alawathugoda",
+    "longitude": 80.6074,
+    "latitude": 7.4056
+  },
+  {
+    "id": 11,
+    "code": "ALW",
+    "name": "Alawetti",
+    "longitude": 80.5563,
+    "latitude": 7.4279
+  },
+  {
+    "id": 12,
+    "code": "ALW2",
+    "name": "Alawwa",
+    "longitude": 80.2351,
+    "latitude": 7.2968
+  },
+  {
+    "id": 13,
+    "code": "ALB",
+    "name": "Alubomulla",
+    "longitude": 79.9489,
+    "latitude": 6.7085
+  },
+  {
+    "id": 14,
+    "code": "ALU",
+    "name": "Aluthgama",
+    "longitude": 80.0004,
+    "latitude": 6.4346
+  },
+  {
+    "id": 15,
+    "code": "AMB",
+    "name": "Ambalangoda",
+    "longitude": 80.0545,
+    "latitude": 6.2352
+  },
+  {
+    "id": 16,
+    "code": "AMT",
+    "name": "Ambalantota",
+    "longitude": 81.0203,
+    "latitude": 6.1303
+  },
+  {
+    "id": 17,
+    "code": "ABE",
+    "name": "Ambepussa",
+    "longitude": 80.2112,
+    "latitude": 7.2418
+  },
+  {
+    "id": 18,
+    "code": "AMP",
+    "name": "Ampara",
+    "longitude": 81.6667,
+    "latitude": 7.2833
+  },
+  {
+    "id": 19,
+    "code": "ANA1",
+    "name": "Anaikotai",
+    "longitude": 79.8330,
+    "latitude": 8.1000
+  },
+  {
+    "id": 20,
+    "code": "ANA2",
+    "name": "Anamaduwa",
+    "longitude": 80.0144,
+    "latitude": 7.8775
+  },
+  {
+    "id": 21,
+    "code": "ANG",
+    "name": "Angunukolapelassa",
+    "longitude": 80.8981,
+    "latitude": 6.1644
+  },
+  {
+    "id": 22,
+    "code": "ANU",
+    "name": "Anuradhapura",
+    "longitude": 80.4131,
+    "latitude": 8.3122
+  },
+  {
+    "id": 23,
+    "code": "ARC",
+    "name": "Arachchikattuwa",
+    "longitude": 79.8333,
+    "latitude": 7.6667
+  },
+  {
+    "id": 24,
+    "code": "ARA2",
+    "name": "Aralaganwilla",
+    "longitude": 81.1747,
+    "latitude": 7.7693
+  },
+  {
+    "id": 25,
+    "code": "ARA3",
+    "name": "Aranayaka",
+    "longitude": 80.4547,
+    "latitude": 7.1476
+  },
+  {
+    "id": 26,
+    "code": "ATT",
+    "name": "Attidiya",
+    "longitude": 79.8815,
+    "latitude": 6.8262
+  },
+  {
+    "id": 27,
+    "code": "AWS",
+    "name": "Awissawella",
+    "longitude": 80.2183,
+    "latitude": 6.9531
+  },
+  {
+    "id": 28,
+    "code": "BADL1",
+    "name": "Badalgama",
+    "longitude": 80.2500,
+    "latitude": 7.6670
+  },
+  {
+    "id": 30,
+    "code": "BADU",
+    "name": "Badulla",
+    "longitude": 81.0564,
+    "latitude": 6.9847
+  },
+  {
+    "id": 31,
+    "code": "BALG",
+    "name": "Balangoda",
+    "longitude": 80.7048,
+    "latitude": 6.6669
+  },
+  {
+    "id": 32,
+    "code": "BAND",
+    "name": "Bandaragama",
+    "longitude": 79.9880,
+    "latitude": 6.7144
+  },
+  {
+    "id": 33,
+    "code": "BTPL",
+    "name": "Batapola",
+    "longitude": 80.1138,
+    "latitude": 6.2242
+  },
+  {
+    "id": 34,
+    "code": "BTML",
+    "name": "Battaramulla",
+    "longitude": 79.9181,
+    "latitude": 6.8964
+  },
+  {
+    "id": 35,
+    "code": "BTCL",
+    "name": "Batticlo",
+    "longitude": 81.6967,
+    "latitude": 7.7249
+  },
+  {
+    "id": 36,
+    "code": "BTW",
+    "name": "Batuwatta",
+    "longitude": 79.9347,
+    "latitude": 7.0528
+  },
+  {
+    "id": 37,
+    "code": "BAL",
+    "name": "Balangoda",
+    "longitude": 80.7048,
+    "latitude": 6.6669
+  },
+  {
+    "id": 38,
+    "code": "BELW",
+    "name": "Bellanwila",
+    "longitude": 79.8900,
+    "latitude": 6.8414
+  },
+  {
+    "id": 39,
+    "code": "BEMA",
+    "name": "Belumara",
+    "longitude": 80.0123,
+    "latitude": 7.0560
+  },
+  {
+    "id": 40,
+    "code": "BENT",
+    "name": "Bentota",
+    "longitude": 79.9958,
+    "latitude": 6.4260
+  },
+  {
+    "id": 41,
+    "code": "BERG",
+    "name": "Beregalla",
+    "longitude": 80.9180,
+    "latitude": 6.7634
+  },
+  {
+    "id": 42,
+    "code": "BERU",
+    "name": "Beruwela",
+    "longitude": 79.9832,
+    "latitude": 6.4788
+  },
+  {
+    "id": 43,
+    "code": "BIBE",
+    "name": "Bibile",
+    "latitude": 7.1624,
+    "longitude": 81.2216
+  },
+  {
+    "id": 44,
+    "code": "BING",
+    "name": "Bingiriya",
+    "latitude": 7.5314,
+    "longitude": 79.8744
+  },
+  {
+    "id": 45,
+    "code": "BOOS",
+    "name": "Boossa",
+    "latitude": 6.0889,
+    "longitude": 80.1561
+  },
+  {
+    "id": 46,
+    "code": "BIYG",
+    "name": "Biyagama",
+    "latitude": 6.9423,
+    "longitude": 79.9988
+  },
+  {
+    "id": 47,
+    "code": "BORA",
+    "name": "Boralesgamuwa",
+    "latitude": 6.8412,
+    "longitude": 79.9025
+  },
+  {
+    "id": 48,
+    "code": "BULS",
+    "name": "Bulathsinhala",
+    "latitude": 6.6487,
+    "longitude": 80.1791
+  },
+  {
+    "id": 49,
+    "code": "BUTT",
+    "name": "Buttala",
+    "latitude": 6.7589,
+    "longitude": 81.2491
+  },
+  {
+    "id": 50,
+    "code": "CHK",
+    "name": "Chankanai",
+    "longitude": 79.9667,
+    "latitude": 9.7500
+  },
+  {
+    "id": 51,
+    "code": "CHV",
+    "name": "Chavakachcheri",
+    "longitude": 80.1500,
+    "latitude": 9.6500
+  },
+  {
+    "id": 52,
+    "code": "CHL",
+    "name": "Chilaw",
+    "longitude": 79.7953,
+    "latitude": 7.5758
+  },
+  {
+    "id": 53,
+    "code": "CHB",
+    "name": "China bay",
+    "longitude": 81.1889,
+    "latitude": 8.5388
+  },
+  {
+    "id": 54,
+    "code": "CNK",
+    "name": "Chunnakam",
+    "longitude": 80.0245,
+    "latitude": 9.7376
+  },
+  {
+    "id": 55,
+    "code": "CDK",
+    "name": "Chundikulam",
+    "longitude": 80.5322,
+    "latitude": 9.5142
+  },
+  {
+    "id": 56,
+    "code": "COL1",
+    "name": "Colombo 1",
+    "longitude": 79.8612,
+    "latitude": 6.9271
+  },
+  {
+    "id": 57,
+    "code": "COL2",
+    "name": "Colombo 2",
+    "longitude": 79.8520,
+    "latitude": 6.9320
+  },
+  {
+    "id": 58,
+    "code": "COL3",
+    "name": "Colombo 3",
+    "longitude": 79.8500,
+    "latitude": 6.9386
+  },
+  {
+    "id": 59,
+    "code": "COL4",
+    "name": "Colombo 4",
+    "longitude": 79.8615,
+    "latitude": 6.9520
+  },
+  {
+    "id": 60,
+    "code": "COL5",
+    "name": "Colombo 5",
+    "longitude": 79.8640,
+    "latitude": 6.9610
+  },
+  {
+    "id": 61,
+    "code": "COL6",
+    "name": "Colombo 6",
+    "longitude": 79.8680,
+    "latitude": 6.9750
+  },
+  {
+    "id": 62,
+    "code": "COL7",
+    "name": "Colombo 7",
+    "longitude": 79.8670,
+    "latitude": 6.9600
+  },
+  {
+    "id": 63,
+    "code": "COL8",
+    "name": "Colombo 8",
+    "longitude": 79.8680,
+    "latitude": 6.9510
+  },
+  {
+    "id": 64,
+    "code": "COL9",
+    "name": "Colombo 9",
+    "longitude": 79.8680,
+    "latitude": 6.9450
+  },
+  {
+    "id": 65,
+    "code": "COL10",
+    "name": "Colombo 10",
+    "longitude": 79.8650,
+    "latitude": 6.9400
+  },
+  {
+    "id": 66,
+    "code": "COL11",
+    "name": "Colombo 11",
+    "longitude": 79.8630,
+    "latitude": 6.9350
+  },
+  {
+    "id": 67,
+    "code": "COL12",
+    "name": "Colombo 12",
+    "longitude": 79.8600,
+    "latitude": 6.9300
+  },
+  {
+    "id": 68,
+    "code": "COL13",
+    "name": "Colombo 13",
+    "longitude": 79.8550,
+    "latitude": 6.9250
+  },
+  {
+    "id": 69,
+    "code": "COL14",
+    "name": "Colombo 14",
+    "longitude": 79.8500,
+    "latitude": 6.9200
+  },
+  {
+    "id": 70,
+    "code": "COL15",
+    "name": "Colombo 15",
+    "longitude": 79.8450,
+    "latitude": 6.9150
+  },
+  {
+    "id": 71,
+    "code": "DAM",
+    "name": "Dambulla",
+    "longitude": 80.6513,
+    "latitude": 7.8627
+  },
+  {
+    "id": 72,
+    "code": "DBN",
+    "name": "Dambadeniya",
+    "longitude": 7.5833,
+    "latitude": 80.0000
+  },
+  {
+    "id": 73,
+    "code": "DKT",
+    "name": "Dankotuwa",
+    "longitude": 79.8913,
+    "latitude": 7.2973
+  },
+  {
+    "id": 74,
+    "code": "DGT",
+    "name": "Dharga Town",
+    "longitude": 6.5220,
+    "latitude": 79.9670
+  },
+  {
+    "id": 75,
+    "code": "DHT",
+    "name": "Dehiattakandiya",
+    "longitude": 81.0465,
+    "latitude": 7.6713
+  },
+  {
+    "id": 76,
+    "code": "DHL",
+    "name": "Dehiwela",
+    "longitude": 79.8833,
+    "latitude": 6.8667
+  },
+  {
+    "id": 77,
+    "code": "DHL2",
+    "name": "Dehiyalakandiya",
+    "longitude": 81.0465,
+    "latitude": 7.6713
+  },
+  {
+    "id": 78,
+    "code": "DKA",
+    "name": "Dekatana",
+    "longitude": 80.0481,
+    "latitude": 6.9694
+  },
+  {
+    "id": 79,
+    "code": "DLG",
+    "name": "Delgoda",
+    "longitude": 80.0080,
+    "latitude": 6.9909
+  },
+  {
+    "id": 80,
+    "code": "DLT",
+    "name": "Deltota",
+    "longitude": 80.7016,
+    "latitude": 7.1727
+  },
+  {
+    "id": 81,
+    "code": "DMG",
+    "name": "Dematagoda",
+    "longitude": 79.8695,
+    "latitude": 6.9356
+  },
+  {
+    "id": 82,
+    "code": "DEN",
+    "name": "Deniyaya",
+    "longitude": 80.5583,
+    "latitude": 6.3444
+  },
+  {
+    "id": 83,
+    "code": "DCK",
+    "name": "Dickoya",
+    "longitude": 80.6000,
+    "latitude": 6.8667
+  },
+  {
+    "id": 84,
+    "code": "DMH",
+    "name": "Dimbulagala",
+    "longitude": 81.1436,
+    "latitude": 7.8600
+  },
+  {
+    "id": 85,
+    "code": "DWP",
+    "name": "Diwlapitiya",
+    "longitude": 79.8875,
+    "latitude": 6.9108
+  },
+  {
+    "id": 86,
+    "code": "DYA",
+    "name": "Diyatalawa",
+    "longitude": 80.9569,
+    "latitude": 6.8114
+  },
+  {
+    "id": 87,
+    "code": "DMS",
+    "name": "Dumalasooriya",
+    "longitude": 80.8478,
+    "latitude": 6.8326
+  },
+  {
+    "id": 88,
+    "code": "EHE",
+    "name": "Eheliyagoda",
+    "latitude": 6.8502,
+    "longitude": 80.2624
+  },
+  {
+    "id": 89,
+    "code": "ELP",
+    "name": "Elpitiya",
+    "latitude": 6.2870,
+    "longitude": 80.1596
+  },
+  {
+    "id": 90,
+    "code": "EMB",
+    "name": "Embilipitiya",
+    "latitude": 6.3439,
+    "longitude": 80.8489
+  },
+  {
+    "id": 91,
+    "code": "ERA",
+    "name": "Eravur",
+    "latitude": 7.7667,
+    "longitude": 81.6000
+  },
+  {
+    "id": 92,
+    "code": "GLG",
+    "name": "Galagedera",
+    "longitude": 80.5275,
+    "latitude": 7.3683
+  },
+  {
+    "id": 93,
+    "code": "GLW",
+    "name": "Galawella",
+    "longitude": 80.5694,
+    "latitude": 7.7575
+  },
+  {
+    "id": 94,
+    "code": "GBW",
+    "name": "Galenbinduwewa",
+    "longitude": 80.7167,
+    "latitude": 8.2833
+  },
+  {
+    "id": 95,
+    "code": "GGM",
+    "name": "Galgamuwa",
+    "longitude": 80.2879,
+    "latitude": 7.9865
+  },
+  {
+    "id": 96,
+    "code": "GLH",
+    "name": "Galaha",
+    "longitude": 80.6715,
+    "latitude": 7.1968
+  },
+  {
+    "id": 97,
+    "code": "GKL",
+    "name": "Galkulama",
+    "longitude": 80.5008,
+    "latitude": 8.2735
+  },
+  {
+    "id": 98,
+    "code": "GLE",
+    "name": "Galle",
+    "longitude": 80.22098,
+    "latitude": 6.05352
+  },
+  {
+    "id": 99,
+    "code": "GMP",
+    "name": "Gampaha",
+    "longitude": 80.01437,
+    "latitude": 7.08731
+  },
+  {
+    "id": 100,
+    "code": "GLG",
+    "name": "Galgamuwa",
+    "longitude": 80.2879,
+    "latitude": 7.9865
+  },
+  {
+    "id": 101,
+    "code": "GLH",
+    "name": "Galaha",
+    "longitude": 80.6667,
+    "latitude": 7.2167 
+  },
+  {
+    "id": 102,
+    "code": "GMP",
+    "name": "Gampola",
+    "longitude": 80.5696,
+    "latitude": 7.1643
+  },
+  {
+    "id": 103,
+    "code": "GNL",
+    "name": "Ganemulla",
+    "longitude": 79.9668,
+    "latitude": 7.0624
+  },
+  {
+    "id": 104,
+    "code": "GIN",
+    "name": "Ginigathena",
+    "longitude": 80.4883,
+    "latitude": 6.9857
+  },
+  {
+    "id": 105,
+    "code": "GRD",
+    "name": "Girandurukotte",
+    "longitude": 81.0175,
+    "latitude": 7.4629
+  },
+  {
+    "id": 106,
+    "code": "GIR",
+    "name": "Giritale",
+    "longitude": 80.9333,
+    "latitude": 7.9833
+  },
+  {
+    "id": 107,
+    "code": "HAL",
+    "name": "Halihella",
+    "latitude": 6.9536,
+    "longitude": 81.0341
+  },
+  {
+    "id": 108,
+    "code": "HAM",
+    "name": "Hambantota",
+    "latitude": 6.1246,
+    "longitude": 81.1225
+  },
+  {
+    "id": 109,
+    "code": "HAN",
+    "name": "Hanwella",
+    "latitude": 6.8978,
+    "longitude": 80.0814
+  },
+  {
+    "id": 110,
+    "code": "HAP",
+    "name": "Haputale",
+    "latitude": 6.7678,
+    "longitude": 80.9586
+  },
+  {
+    "id": 111,
+    "code": "HAT",
+    "name": "Hatton",
+    "latitude": 6.9003,
+    "longitude": 80.5966
+  },
+  {
+    "id": 112,
+    "code": "HEM",
+    "name": "Hemmathagama",
+    "latitude": 7.1739,
+    "longitude": 80.4999
+  },
+  {
+    "id": 113,
+    "code": "HET",
+    "name": "Hettipola",
+    "latitude": 7.5331,
+    "longitude": 80.9152
+  },
+  {
+    "id": 114,
+    "code": "HIK",
+    "name": "Hikaduwa",
+    "latitude": 6.1407,
+    "longitude": 80.1012
+  },
+  {
+    "id": 115,
+    "code": "HIN",
+    "name": "Hingurakgoda",
+    "latitude": 8.0416,
+    "longitude": 80.9532
+  },
+  {
+    "id": 116,
+    "code": "HID",
+    "name": "Hiniduma",
+    "latitude": 6.3094,
+    "longitude": 80.3241
+  },
+  {
+    "id": 117,
+    "code": "HOK",
+    "name": "Hokandara",
+    "latitude": 6.8743,
+    "longitude": 79.9696
+  },
+  {
+    "id": 118,
+    "code": "HOM",
+    "name": "Homagama",
+    "latitude": 6.8456,
+    "longitude": 80.0036
+  },
+  {
+    "id": 119,
+    "code": "HOR",
+    "name": "Horana",
+    "latitude": 6.7230,
+    "longitude": 80.0647
+  },
+  {
+    "id": 120,
+    "code": "HOP",
+    "name": "Horawpatana",
+    "latitude": 8.6181,
+    "longitude": 80.8294
+  },
+  {
+    "id": 121,
+    "code": "IDH",
+    "name": "IDH (Gothatuwa)",
+    "longitude": 79.9134,
+    "latitude": 6.9230
+  },
+  {
+    "id": 121,
+    "code": "ING1",
+    "name": "Ingiriya",
+    "longitude": 80.1625,
+    "latitude": 6.7404
+  },
+  {
+    "id": 123,
+    "code": "JEL",
+    "name": "Ja-Ela",
+    "longitude": 79.8919,
+    "latitude": 7.0744
+  },
+  {
+    "id": 124,
+    "code": "JAF",
+    "name": "Jaffna",
+    "longitude": 80.0074,
+    "latitude": 9.6685
+  },
+  {
+    "id": 125,
+    "code": "JYP",
+    "name": "Jayanthipura",
+    "longitude": 81.0000,
+    "latitude": 8.0000
+  },
+  {
+    "id": 126,
+    "code": "KKS",
+    "name": "K.K.S beach",
+    "longitude": 80.0461,
+    "latitude": 9.8165
+  },
+  {
+    "id": 127,
+    "code": "KAD",
+    "name": "Kadawatha",
+    "longitude": 79.9499,
+    "latitude": 7.0014
+  },
+  {
+    "id": 128,
+    "code": "KDG",
+    "name": "Kadugannawa",
+    "longitude": 80.5188,
+    "latitude": 7.2550
+  },
+  {
+    "id": 129,
+    "code": "KDW",
+    "name": "Kaduwela",
+    "longitude": 79.9828,
+    "latitude": 6.9291
+  },
+  {
+    "id": 130,
+    "code": "KGA",
+    "name": "Kegalla",
+    "longitude": 80.3464,
+    "latitude": 7.2513
+  },
+  {
+    "id": 131,
+    "code": "KHT",
+    "name": "Kahatuduwa",
+    "longitude": 79.9948,
+    "latitude": 6.7823
+  },
+  {
+    "id": 132,
+    "code": "KHW",
+    "name": "Kahawatta",
+    "longitude": 80.5744,
+    "latitude": 6.5826
+  },
+  {
+    "id": 134,
+    "code": "KTH",
+    "name": "Kaithadi",
+    "longitude": 80.1000,
+    "latitude": 9.6667
+  },
+  {
+    "id": 135,
+    "code": "KLY",
+    "name": "Kalayankadu",
+    "longitude": 80.4078,
+    "latitude": 6.5369
+  },
+  {
+    "id": 136,
+    "code": "KLL",
+    "name": "Kallandi",
+    "longitude": 8.2000,
+    "latitude": 79.7170
+  },
+  {
+    "id": 137,
+    "code": "KLM",
+    "name": "Kalmunai",
+    "longitude": 81.8167,
+    "latitude": 7.4167
+  },
+  {
+    "id": 138,
+    "code": "KLP",
+    "name": "Kalpitiya",
+    "longitude": 79.71667,
+    "latitude": 8.16667
+  },
+  {
+    "id": 139,
+    "code": "KBL",
+    "name": "Kalubowila",
+    "longitude": 79.88333,
+    "latitude": 6.88333
+  },
+  {
+    "id": 140,
+    "code": "KTR",
+    "name": "Kalutara",
+    "longitude": 79.96028,
+    "latitude": 6.58694
+  },
+  {
+    "id": 141,
+    "code": "KBU",
+    "name": "Kamburupitiya",
+    "longitude": 80.5670,
+    "latitude": 6.0830
+  },
+  {
+    "id": 142,
+    "code": "KDY",
+    "name": "Kandy",
+    "longitude": 80.63500,
+    "latitude": 7.29306
+  },
+  {
+    "id": 143,
+    "code": "KTL",
+    "name": "Kantale",
+    "longitude": 81.00699,
+    "latitude": 8.35126
+  },
+  {
+    "id": 144,
+    "code": "KRG",
+    "name": "Karainagar",
+    "longitude": 79.8817,
+    "latitude": 9.7429
+  },
+  {
+    "id": 145,
+    "code": "KTN",
+    "name": "Katana",
+    "longitude": 79.8940806,
+    "latitude": 7.2467957
+  },
+  {
+    "id": 146,
+    "code": "KAT",
+    "name": "Kataragama",
+    "longitude": 81.3346,
+    "latitude": 6.4134
+  },
+  {
+    "id": 147,
+    "code": "KHK",
+    "name": "Kathankudi",
+    "longitude": 81.7260,
+    "latitude": 7.6854
+  },
+  {
+    "id": 148,
+    "code": "KHD",
+    "name": "Kantharmadam",
+    "longitude": 80.0196,
+    "latitude": 9.6782
+  },
+  {
+    "id": 149,
+    "code": "KTG",
+    "name": "Katugastota",
+    "longitude": 80.6211,
+    "latitude": 7.3161
+  },
+  {
+    "id": 150,
+    "code": "KATY",
+    "name": "Katunayake",
+    "longitude": 79.8840,
+    "latitude": 7.1800
+  },
+  {
+    "id": 151,
+    "code": "KTA",
+    "name": "Katuwana",
+    "longitude": 80.6909,
+    "latitude": 6.2636
+  },
+  {
+    "id": 152,
+    "code": "KYR",
+    "name": "Kaithady ",
+    "longitude": 80.1010,
+    "latitude": 9.6884
+  },
+  {
+    "id": 153,
+    "code": "KEG",
+    "name": "Kegalle",
+    "longitude": 7.2592,
+    "latitude": 7.2592
+  },
+  {
+    "id": 154,
+    "code": "KKR",
+    "name": "Kekirawa",
+    "longitude": 80.3050,
+    "latitude": 8.0600
+  },
+  {
+    "id": 155,
+    "code": "KLY",
+    "name": "Kelaniya",
+    "longitude": 79.9220,
+    "latitude": 6.9553
+  },
+  {
+    "id": 156,
+    "code": "KEP",
+    "name": "Keppetipola",
+    "longitude": 80.8789,
+    "latitude": 6.8808
+  },
+  {
+    "id": 157,
+    "code": "KIN",
+    "name": "Kinniya",
+    "longitude": 81.1845,
+    "latitude": 8.4983
+  },
+  {
+    "id": 158,
+    "code": "KIRB",
+    "name": "Kiribathgoda",
+    "longitude": 79.9961,
+    "latitude": 6.9781
+  },
+  {
+    "id": 159,
+    "code": "KIRL",
+    "name": "Kirillawala",
+    "longitude": 79.9830,
+    "latitude": 7.0281
+  },
+  {
+    "id": 160,
+    "code": "KIRI",
+    "name": "Kirindiwela",
+    "longitude": 80.1282,
+    "latitude": 7.0417
+  },
+  {
+    "id": 161,
+    "code": "KITHU",
+    "name": "Kitulgala",
+    "longitude": 80.42642, 
+    "latitude": 6.99276
+  },
+  {
+    "id": 162,
+    "code": "KOBE",
+    
+    "name": "Kobeigane",
+    "longitude": 80.1261,
+    "latitude": 7.6551
+  },
+  {
+    "id": 163,
+    "code": "KOCH",
+    "name": "Kochchikade",
+    "longitude": 79.8603,
+    "latitude": 7.2657
+  },
+  {
+    "id": 164,
+    "code": "KOG",
+    "name": "Koggala",
+    "longitude": 80.3352,
+    "latitude": 6.0007
+  },
+  {
+    "id": 165,
+    "code": "KOHU",
+    "name": "Kohuwela",
+    "longitude": 79.8855,
+    "latitude": 6.8625
+  },
+  {
+    "id": 166,
+    "code": "KOKU",
+    "name": "Kokkuvil",
+    "longitude": 80.0211,
+    "latitude": 9.6908
+  },
+  {
+    "id": 167,
+    "code": "KBG",
+    "name": "Kolambagedara",
+    "longitude": 79.85399,
+    "latitude": 6.93304
+  },
+  {
+    "id": 168,
+    "code": "KLN",
+    "name": "Kolonnawa",
+    "longitude": 79.89444,
+    "latitude": 6.93167
+  },
+  {
+    "id": 169,
+    "code": "KOLN",
+    "name": "Kolonne",
+    "longitude": 80.416,
+    "latitude": 6.2419
+  },
+  {
+    "id": 170,
+    "code": "KND",
+    "name": "Kondavil",
+    "longitude": 80.0233,
+    "latitude": 9.7049
+  },
+  {
+    "id": 171,
+    "code": "KNW",
+    "name": "Konwewa",
+    "longitude": 80.7469,
+    "latitude": 8.4089
+  },
+  {
+    "id": 172,
+    "code": "KPP",
+    "name": "Koppai",
+    "longitude": 80.0489,
+    "latitude": 9.7065
+  },
+  {
+    "id": 173,
+    "code": "KSGM",
+    "name": "Kosgama",
+    "longitude": 80.1369,
+    "latitude": 6.9397
+  },
+  {
+    "id": 173,
+    "code": "KSW",
+    "name": "Koswatta",
+    "longitude": 79.92833,
+    "latitude": 6.89111
+  },
+  {
+    "id": 174,
+    "code": "KOTI",
+    "name": "Kotikawatta",
+    "longitude": 79.9095,
+    "latitude": 6.9269
+  },
+  {
+    "id": 175,
+    "code": "KOTT",
+    "name": "Kottawa",
+    "longitude": 79.9647,
+    "latitude": 6.8414
+  },
+  {
+    "id": 176,
+    "code": "KOTE",
+    "name": "Kotte",
+    "longitude": 79.9025,
+    "latitude": 6.8941
+  },
+  {
+    "id": 177,
+    "code": "KOTG",
+    "name": "Kotugoda",
+    "longitude": 79.9248,
+    "latitude": 7.1235
+  },
+  {
+    "id": 178,
+    "code": "KUCH",
+    "name": "Kuchchuvelli",
+    "longitude": 81.0948,
+    "latitude": 8.8214
+  },
+  {
+    "id": 179,
+    "code": "KULI",
+    "name": "Kuliyapitiya",
+    "longitude": 80.0401,
+    "latitude": 7.4688
+  },
+  {
+    "id": 180,
+    "code": "KURU",
+    "name": "Kurunegala",
+    "longitude": 80.3670,
+    "latitude": 7.4830
+  },
+  {
+    "id": 181,
+    "code": "KRUW",
+    "name": "Kuruwita",
+    "longitude": 80.3615,
+    "latitude": 6.8218
+  },
+  {
+    "id": 182,
+    "code": "LIND",
+    "name": "Lindula",
+    "longitude": 80.6717,
+    "latitude": 6.9019
+  },
+  {
+    "id": 183,
+    "code": "LUNU",
+    "name": "Lunuwila",
+    "longitude": 79.8727,
+    "latitude": 7.3559
+  },
+  {
+    "id": 184,
+    "code": "MDP",
+    "name": "Madampe",
+    "longitude": 79.8413,
+    "latitude": 7.4972
+  },
+  {
+    "id": 185,
+    "code": "MDE",
+    "name": "Madawella",
+    "longitude": 6.9832,
+    "latitude": 6.9832
+  },
+  {
+    "id": 186,
+    "code": "MDL",
+    "name": "Madulkelleh",
+    "longitude": 80.7333,
+    "latitude": 7.4000
+  },
+  {
+    "id": 187,
+    "code": "MDR",
+    "name": "Madurankuliya",
+    "longitude": 79.8213,
+    "latitude": 7.9081
+  },
+  {
+    "id": 188,
+    "code": "MAW",
+    "name": "Maeawilla",
+    "longitude": null,
+    "latitude": null
+  },
+  {
+    "id": 189,
+    "code": "MGG",
+    "name": "Maggona",
+    "longitude": 79.9957,
+    "latitude": 6.5096
+  },
+  {
+    "id": 190,
+    "code": "MHR",
+    "name": "Mahara",
+    "longitude": 79.9333,
+    "latitude": 7.1602
+  },
+  {
+    "id": 191,
+    "code": "MGM",
+    "name": "Maharagama",
+    "longitude": 79.9269,
+    "latitude": 6.8476
+  },
+  {
+    "id": 191,
+    "code": "MHW",
+    "name": "Mahawewa",
+    "longitude": 79.8254,
+    "latitude": 7.4573
+  },
+  {
+    "id": 192,
+    "code": "MKD",
+    "name": "Makandura",
+    "longitude": 79.9773,
+    "latitude": 7.3225
+  },
+  {
+    "id": 193,
+    "code": "MAKO",
+    "name": "Makola",
+    "latitude": 6.8500,
+    "longitude": 79.9500
+  },
+  {
+    "id": 194,
+    "code": "MALA",
+    "name": "Malabe",
+    "latitude": 6.9274,
+    "longitude": 79.9840
+  },
+  {
+    "id": 195,
+    "code": "MALI",
+    "name": "Maligawatta",
+    "latitude": 6.9419,
+    "longitude": 79.8687
+  },
+  {
+    "id": 196,
+    "code": "MALW",
+    "name": "Malwala",
+    "latitude": 80.4340,
+    "longitude": 6.7079
+  },
+  {
+    "id": 197,
+    "code": "MAMP",
+    "name": "Mampitiya",
+    "latitude": 7.2488,
+    "longitude": 80.5765
+  },
+  {
+    "id": 198,
+    "code": "MANI",
+    "name": "Manipay",
+    "latitude": 9.7291,
+    "longitude": 79.9925
+  },
+  {
+    "id": 199,
+    "code": "MANN",
+    "name": "Mannar",
+    "latitude": 8.9833,
+    "longitude": 79.9000
+  },
+  {
+    "id": 200,
+    "code": "MARW",
+    "name": "Marawila",
+    "latitude": 7.4847,
+    "longitude": 79.9243
+  },
+  {
+    "id": 201,
+    "code": "MARU",
+    "name": "Maruthanamadam",
+    "latitude": 9.7295,
+    "longitude": 80.0234
+  },
+  {
+    "id": 202,
+    "code": "MASK",
+    "name": "Maskeliya",
+    "latitude": 6.9319,
+    "longitude": 80.6606
+  },
+  {
+    "id": 203,
+    "code": "MATA",
+    "name": "Matale",
+    "latitude": 7.4670,
+    "longitude": 80.6237
+  },
+  {
+    "id": 204,
+    "code": "MATA",
+    "name": "Matara",
+    "latitude": 5.9481,
+    "longitude": 80.5351
+  },
+  {
+    "id": 205,
+    "code": "MATH",
+    "name": "Mathugama",
+    "latitude": 6.6473,
+    "longitude": 80.1344
+  },
+  {
+    "id": 206,
+    "code": "MAWA",
+    "name": "Mawanella",
+    "latitude": 7.2276,
+    "longitude": 80.5233
+  },
+  {
+    "id": 207,
+    "code": "MAWA",
+    "name": "Mawatagama",
+    "latitude": 7.3519,
+    "longitude": 80.4373
+  },
+  {
+    "id": 208,
+    "code": "MEDI",
+    "name": "Medirigiriya",
+    "latitude": 7.7320,
+    "longitude": 81.0924
+  },
+  {
+    "id": 209,
+    "code": "MELS",
+    "name": "Melsiripura",
+    "latitude": 7.3591,
+    "longitude": 80.4997
+  },
+  {
+    "id": 210,
+    "code": "MHAY",
+    "name": "Mhiyangana",
+    "latitude": 7.3316,
+    "longitude": 81.0037
+  },
+  {
+    "id": 211,
+    "code": "MIHI",
+    "name": "Mihintale",
+    "latitude": 8.3456,
+    "longitude": 80.6187
+  },
+  {
+    "id": 212,
+    "code": "MINN",
+    "name": "Minneriya",
+    "latitude": 8.0050,
+    "longitude": 80.9120
+  },
+  {
+    "id": 213,
+    "code": "MINT",
+    "name": "Minthauur",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": 214,
+    "code": "MINU",
+    "name": "Minuwangate",
+    "latitude": 7.7037,
+    "longitude": 80.2572
+  },
+  {
+    "id": 215,
+    "code": "MIRI",
+    "name": "Mirigama",
+    "latitude": 7.1683,
+    "longitude": 80.1072
+  },
+  {
+    "id": 216,
+    "code": "MIRI",
+    "name": "Mirihana",
+    "latitude": 6.8750,
+    "longitude": 79.8942
+  },
+  {
+    "id": 217,
+    "code": "MIRI",
+    "name": "Mirissa",
+    "latitude": 5.9485,
+    "longitude": 80.4541
+  },
+  {
+    "id": 218,
+    "code": "MOLA",
+    "name": "Molagoda",
+    "latitude": 7.1500,
+    "longitude": 79.9167
+  },
+  {
+    "id": 219,
+    "code": "MONA",
+    "name": "Monaragala",
+    "latitude": 6.9143,
+    "longitude": 81.3417
+  },
+  {
+    "id": 220,
+    "code": "MOOA",
+    "name": "Mooalai",
+    "latitude": 9.7500,
+    "longitude": 79.8500
+  },
+  {
+    "id": 221,
+    "code": "MORA",
+    "name": "Moragaswewa",
+    "latitude": 8.0327,
+    "longitude": 80.7741
+  },
+  {
+    "id": 222,
+    "code": "MORK",
+    "name": "Morakanda",
+    "latitude": 7.1667,
+    "longitude": 80.2500
+  },
+  {
+    "id": 223,
+    "code": "MORA",
+    "name": "Moratuwa",
+    "latitude": 6.7784,
+    "longitude": 79.8827
+  },
+  {
+    "id": 224,
+    "code": "MORA",
+    "name": "Morawaka",
+    "latitude": 6.3833,
+    "longitude": 80.3833
+  },
+  {
+    "id": 225,
+    "code": "MTLA",
+    "name": "Mt Lavinia",
+    "latitude": 6.8124,
+    "longitude": 79.8667
+  },
+  {
+    "id": 226,
+    "code": "MULL",
+    "name": "Mulleriyaawa",
+    "latitude": 7.0000,
+    "longitude": 79.9500
+  },
+  {
+    "id": 227,
+    "code": "MUTU",
+    "name": "Mutur",
+    "latitude": 9.4772,
+    "longitude": 80.0289
+  },
+  {
+    "id": 228,
+    "code": "NAGO",
+    "name": "Nagoda",
+    "latitude": 6.5183,
+    "longitude": 80.0241
+  },
+  {
+    "id": 229,
+    "code": "NALA",
+    "name": "Nalande",
+    "latitude": 7.663333,
+    "longitude": 80.637222
+  },
+  {
+    "id": 230,
+    "code": "NALL",
+    "name": "Nallur",
+    "latitude": 9.6833,
+    "longitude": 80.0333
+  },
+  {
+    "id": 231,
+    "code": "NARA",
+    "name": "Narammala",
+    "latitude": 7.5900,
+    "longitude": 79.9570
+  },
+  {
+    "id": 232,
+    "code": "NATA",
+    "name": "Natandiya",
+    "latitude": 6.1467,
+    "longitude": 79.9950
+  },
+  {
+    "id": 233,
+    "code": "NAUL",
+    "name": "Naula",
+    "latitude": 7.7071,
+    "longitude": 80.6521
+  },
+  {
+    "id": 234,
+    "code": "NAVA",
+    "name": "Navalapitiya",
+    "latitude": 7.0190,
+    "longitude": 80.5530
+  },
+  {
+    "id": 235,
+    "code": "NAWA",
+    "name": "Nawala",
+    "latitude": 6.9100,
+    "longitude": 79.9220
+  },
+  {
+    "id": 236,
+    "code": "NEER",
+    "name": "Neervely",
+    "latitude": 9.8228,
+    "longitude": 80.0128
+  },
+  {
+    "id": 237,
+    "code": "NEGO",
+    "name": "Negombo",
+    "latitude": 7.2083,
+    "longitude": 79.8350
+  },
+  {
+    "id": 238,
+    "code": "NELU",
+    "name": "Neluwa",
+    "latitude": 6.1460,
+    "longitude": 80.3060
+  },
+  {
+    "id": 239,
+    "code": "NELY",
+    "name": "Nelyadi",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": 240,
+    "code": "NIKA",
+    "name": "Nikawaratiya",
+    "latitude": 7.6333,
+    "longitude": 80.1667
+  },
+  {
+    "id": 241,
+    "code": "NILA",
+    "name": "Nilavelli",
+    "latitude": 9.8333,
+    "longitude": 79.9333
+  },
+  {
+    "id": 242,
+    "code": "NIRA",
+    "name": "Nirachcholai",
+    "latitude": 8.0349,
+    "longitude": 79.7316
+  },
+  {
+    "id": 243,
+    "code": "NITT",
+    "name": "Nittambuwa ",
+    "latitude": 7.1424,
+    "longitude": 80.1038
+  },
+  {
+    "id": 244,
+    "code": "NIVI",
+    "name": "Nivithigala",
+    "latitude": 6.9333,
+    "longitude": 80.5833
+  },
+  {
+    "id": 245,
+    "code": "NOCH",
+    "name": "Nochchiyagama ",
+    "latitude": 8.2926,
+    "longitude": 80.2266
+  },
+  {
+    "id": 245,
+    "code": "NORT",
+    "name": "Norton Bridge",
+    "latitude": 7.1210,
+    "longitude": 80.7386
+  },
+  {
+    "id": 246,
+    "code": "NUGE",
+    "name": "Nugegoda",
+    "latitude": 6.8833,
+    "longitude": 79.9167
+  },
+  {
+    "id": 247,
+    "code": "NUWA",
+    "name": "Nuwaraeliya",
+    "latitude": 6.9607,
+    "longitude": 80.7693
+  },
+  {
+    "id": 248,
+    "code": "OPAN",
+    "name": "Opanayaka",
+    "latitude": 6.6086,
+    "longitude": 80.6258
+  },
+  {
+    "id": 249,
+    "code": "ORUG",
+    "name": "Orugodawatta",
+    "latitude": 6.9968,
+    "longitude": 79.8795
+  },
+  {
+    "id": 250,
+    "code": "OTIM",
+    "name": "Otimadam",
+    "latitude": 8.6700,
+    "longitude": 79.9000
+  },
+  {
+    "id": 251,
+    "code": "PADA",
+    "name": "Padeniya",
+    "latitude": 7.6556,
+    "longitude": 80.2206
+  },
+  {
+    "id": 252,
+    "code": "PADV",
+    "name": "Padaviya",
+    "latitude": 8.3900,
+    "longitude": 81.0230
+  },
+  {
+    "id": 253,
+    "code": "PALA",
+    "name": "Pachchilapalli ",
+    "latitude": 9.5673,
+    "longitude": 80.3881
+  },
+  {
+    "id": 254,
+    "code": "PAMU",
+    "name": "Pamunugama",
+    "latitude": 7.0281,
+    "longitude": 79.9290
+  },
+  {
+    "id": 255,
+    "code": "PANA",
+    "name": "Panadura",
+    "latitude": 6.7153,
+    "longitude": 79.9072
+  },
+  {
+    "id": 256,
+    "code": "PANA2",
+    "name": "Panagamuwa",
+    "latitude": 7.4899,
+    "longitude": 80.5188
+  },
+  {
+    "id": 257,
+    "code": "PAND",
+    "name": "Pandituruppu",
+    "latitude": 7.4263,
+    "longitude": 81.8211
+  },
+  {
+    "id": 258,
+    "code": "PANN",
+    "name": "Pannala",
+    "latitude": 7.2547,
+    "longitude": 79.9452
+  },
+  {
+    "id": 259,
+    "code": "PANN2",
+    "name": "Pannipitiya",
+    "latitude": 6.8432,
+    "longitude": 79.9557
+  },
+  {
+    "id": 260,
+    "code": "PARA",
+    "name": "Paranagama",
+    "latitude": 8.0709,
+    "longitude": 81.0962
+  },
+  {
+    "id": 261,
+    "code": "PASS",
+    "name": "Passara",
+    "latitude": 6.8833,
+    "longitude": 81.1333
+  },
+  {
+    "id": 262,
+    "code": "PASY",
+    "name": "Pasyala",
+    "latitude": 7.3000,
+    "longitude": 79.8500
+  },
+  {
+    "id": 263,
+    "code": "PADA",
+    "name": "Padeniya",
+    "latitude": 7.6556,
+    "longitude": 80.2206
+  },
+  {
+    "id": 264,
+    "code": "PADV",
+    "name": "Padaviya",
+    "latitude": 8.3900,
+    "longitude": 81.0230
+  },
+  {
+    "id": 265,
+    "code": "PALA",
+    "name": "Palavi",
+    "latitude": 9.5673,
+    "longitude": 80.3881
+  },
+  {
+    "id": 266,
+    "code": "PAMU",
+    "name": "Pamunugama",
+    "latitude": 7.0281,
+    "longitude": 79.9290
+  },
+  {
+    "id": 267,
+    "code": "PANA",
+    "name": "Panadura",
+    "latitude": 6.7153,
+    "longitude": 79.9072
+  },
+  {
+    "id": 268,
+    "code": "PANA2",
+    "name": "Panagamuwa",
+    "latitude": 7.4899,
+    "longitude": 80.5188
+  },
+  {
+    "id": 269,
+    "code": "PAND",
+    "name": "Pandituruppu",
+    "latitude": 7.4263,
+    "longitude": 81.8211
+  },
+  {
+    "id": 270,
+    "code": "PANN",
+    "name": "Pannala",
+    "latitude": 7.2547,
+    "longitude": 79.9452
+  },
+  {
+    "id": 271,
+    "code": "PANN2",
+    "name": "Pannipitiya",
+    "latitude": 6.8432,
+    "longitude": 79.9557
+  },
+  {
+    "id": 272,
+    "code": "PARA",
+    "name": "Paranagama",
+    "latitude": 8.0709,
+    "longitude": 81.0962
+  },
+  {
+    "id": 272,
+    "code": "PASS",
+    "name": "Passara",
+    "latitude": 6.8833,
+    "longitude": 81.1333
+  },
+  {
+    "id": 273,
+    "code": "PASY",
+    "name": "Pasyala",
+    "latitude": 7.3000,
+    "longitude": 79.8500
+  },
+  {
+    "id": 274,
+    "code": "PAYA",
+    "name": "Payagala",
+    "latitude": 6.7850,
+    "longitude": 79.9310
+  },
+  {
+    "id": 275,
+    "code": "PELI",
+    "name": "Peliyagoda",
+    "latitude": 6.9761,
+    "longitude": 79.8869
+  },
+  {
+    "id": 276,
+    "code": "PELM",
+    "name": "Pelmadulla",
+    "latitude": 6.6480,
+    "longitude": 80.5960
+  },
+  {
+    "id": 277,
+    "code": "PELW",
+    "name": "Pelwatta",
+    "latitude": 6.7447,
+    "longitude": 81.1968
+  },
+  {
+    "id": 278,
+    "code": "PEPL",
+    "name": "Pepiliyana",
+    "latitude": 6.8564,
+    "longitude": 79.8902
+  },
+  {
+    "id": 279,
+    "code": "PILI",
+    "name": "Piliyandala",
+    "latitude": 6.8490,
+    "longitude": 79.9450
+  },
+  {
+    "id": 280,
+    "code": "POIN",
+    "name": "Point Pedro",
+    "latitude": 9.8167,
+    "longitude": 79.8333
+  },
+  {
+    "id": 281,
+    "code": "POLG",
+    "name": "Polgahawela",
+    "latitude": 7.3957,
+    "longitude": 80.2456
+  },
+  {
+    "id": 282,
+    "code": "POLC",
+    "name": "Polgasowita",
+    "latitude": 6.8634,
+    "longitude": 79.9646
+  },
+  {
+    "id": 283,
+    "code": "PONO",
+    "name": "Polonnaruwa",
+    "latitude": 7.9333,
+    "longitude": 81.0000
+  },
+  {
+    "id": 284,
+    "code": "POTH",
+    "name": "Pothuhera",
+    "latitude": 7.3892,
+    "longitude": 80.1302
+  },
+  {
+    "id": 285,
+    "code": "PUGO",
+    "name": "Pugoda",
+    "latitude": 6.9745,
+    "longitude": 79.9970
+  },
+  {
+    "id": 286,
+    "code": "PULM",
+    "name": "Pulmoddai",
+    "latitude": 8.9446,
+    "longitude": 80.9827
+  },
+  {
+    "id": 287,
+    "code": "PUSS",
+    "name": "Pussellawa",
+    "latitude": 7.0167,
+    "longitude": 80.6000
+  },
+  {
+    "id": 288,
+    "code": "PUTT",
+    "name": "Puttalam",
+    "latitude": 8.0346,
+    "longitude": 79.8293
+  },
+  {
+    "id": 289,
+    "code": "RADD",
+    "name": "Raddolugama",
+    "latitude": 7.0333,
+    "longitude": 80.1833
+  },
+  {
+    "id": 290,
+    "code": "RAGA",
+    "name": "Ragama",
+    "latitude": 7.0295,
+    "longitude": 79.9432
+  },
+  {
+    "id": 291,
+    "code": "RAJA",
+    "name": "Rajagiriya",
+    "latitude": 6.9104,
+    "longitude": 79.9111
+  },
+  {
+    "id": 292,
+    "code": "RAJA",
+    "name": "Rajangane",
+    "latitude": 8.1657,
+    "longitude": 80.1964
+  },
+  {
+    "id": 293,
+    "code": "RAMB",
+    "name": "Ramboda",
+    "latitude": 7.1236,
+    "longitude": 80.6761
+  },
+  {
+    "id": 294,
+    "code": "RAMB",
+    "name": "Rambukana",
+    "latitude": 7.1667,
+    "longitude": 80.3833
+  },
+  {
+    "id": 295,
+    "code": "RANB",
+    "name": "Ranbuwa",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": 296,
+    "code": "RATM",
+    "name": "Ratmalana",
+    "latitude": 6.8215,
+    "longitude": 79.8865
+  },
+  {
+    "id": 297,
+    "code": "RATN",
+    "name": "Ratnapura",
+    "latitude": 6.6829,
+    "longitude": 80.4000
+  },
+  {
+    "id": 298,
+    "code": "RATT",
+    "name": "Rattota",
+    "latitude": 7.3545,
+    "longitude": 80.7281
+  },
+  {
+    "id": 299,
+    "code": "RIDI",
+    "name": "Ridigama",
+    "latitude": 7.5569,
+    "longitude": 80.6361
+  },
+  {
+    "id": 300,
+    "code": "RIKI",
+    "name": "Rikilkande",
+    "latitude": 7.0028,
+    "longitude": 80.0686
+  },
+  {
+    "id": 301,
+    "code": "SAMA",
+    "name": "Samanthurai",
+    "latitude": 7.3186,
+    "longitude": 81.8473
+  },
+  {
+    "id": 302,
+    "code": "SAND",
+    "name": "Sandalankawa",
+    "latitude": 7.5533,
+    "longitude": 80.4020
+  },
+  {
+    "id": 303,
+    "code": "SAPU",
+    "name": "Sapugaskanda",
+    "latitude": 7.0308,
+    "longitude": 79.9581
+  },
+  {
+    "id": 304,
+    "code": "SEED",
+    "name": "Seeduwa",
+    "latitude": 7.1083,
+    "longitude": 79.8740
+  },
+  {
+    "id": 305,
+    "code": "SIGI",
+    "name": "Sigiriya",
+    "latitude": 7.9578,
+    "longitude": 80.7608
+  },
+  {
+    "id": 306,
+    "code": "SIYA",
+    "name": "Siyambalahanduwa",
+    "latitude": 6.6574,
+    "longitude": 80.1905
+  },
+  {
+    "id": 307,
+    "code": "SRJA",
+    "name": "Sri Jayawardanapura",
+    "latitude": 6.9000,
+    "longitude": 79.8667
+  },
+  {
+    "id": 308,
+    "code": "TALA",
+    "name": "Talaimannar",
+    "latitude": 8.8753,
+    "longitude": 79.7556
+  },
+  {
+    "id": 309,
+    "code": "TALA",
+    "name": "Talawakella",
+    "latitude": 6.9406,
+    "longitude": 80.7307
+  },
+  {
+    "id": 310,
+    "code": "TAMB",
+    "name": "Tambutegama",
+    "latitude": 7.5667,
+    "longitude": 80.8833
+  },
+  {
+    "id": 311,
+    "code": "TANA",
+    "name": "Tanamalvila",
+    "latitude": 6.4347,
+    "longitude": 81.1308
+  },
+  {
+    "id": 312,
+    "code": "TANG",
+    "name": "Tangalle",
+    "latitude": 6.0125,
+    "longitude": 80.7956
+  },
+  {
+    "id": 313,
+    "code": "TELD",
+    "name": "Teldeniya",
+    "latitude": 7.3333,
+    "longitude": 80.6167
+  },
+  {
+    "id": 314,
+    "code": "THAL",
+    "name": "Thalawathugoda",
+    "latitude": 6.8950,
+    "longitude": 79.9520
+  },
+  {
+    "id": 315,
+    "code": "THAT",
+    "name": "Thatadiru",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": 316,
+    "code": "THEL",
+    "name": "Thelipalai",
+    "latitude": 9.6800,
+    "longitude": 80.0200
+  },
+  {
+    "id": 317,
+    "code": "THIR",
+    "name": "Thirunalwelly",
+    "latitude": 9.6625,
+    "longitude": 80.0542
+  },
+  {
+    "id": 318,
+    "code": "THOT",
+    "name": "Thotalanga",
+    "latitude": 6.9270,
+    "longitude": 79.8840
+  },
+  {
+    "id": 319,
+    "code": "THUL",
+    "name": "Thulhiriya",
+    "latitude": 7.2133,
+    "longitude": 80.1526
+  },
+  {
+    "id": 320,
+    "code": "TIRY",
+    "name": "Tiriyai",
+    "latitude": 9.3300,
+    "longitude": 80.0100
+  },
+  {
+    "id": 321,
+    "code": "TOPU",
+    "name": "Topur",
+    "latitude": 9.8333,
+    "longitude": 79.8667
+  },
+  {
+    "id": 322,
+    "code": "TRIN",
+    "name": "Trincomalee",
+    "latitude": 8.5833,
+    "longitude": 81.2333
+  },
+  {
+    "id": 323,
+    "code": "UDAP",
+    "name": "Udapussellawa",
+    "latitude": 7.0176,
+    "longitude": 80.7531
+  },
+  {
+    "id": 324,
+    "code": "VALV",
+    "name": "Valvettithurai (V.V.D)",
+    "latitude": 9.8000,
+    "longitude": 79.8833
+  },
+  {
+    "id": 325,
+    "code": "VATT",
+    "name": "Vatukottai",
+    "latitude": 9.7418,
+    "longitude": 79.9509
+  },
+  {
+    "id": 326,
+    "code": "VAUN",
+    "name": "Vavuniya",
+    "latitude": 8.7500,
+    "longitude": 80.5000
+  },
+  {
+    "id": 327,
+    "code": "VEYA",
+    "name": "Veyangoda",
+    "latitude": 7.0803,
+    "longitude": 79.9992
+  },
+  {
+    "id": 328,
+    "code": "WADD",
+    "name": "Wadduwa",
+    "latitude": 6.7221,
+    "longitude": 79.9736
+  },
+  {
+    "id": 329,
+    "code": "WAIK",
+    "name": "Waikkala",
+    "latitude": 7.3996,
+    "longitude": 79.8994
+  },
+  {
+    "id": 330,
+    "code": "WALA",
+    "name": "Walasmulla",
+    "latitude": 6.1982,
+    "longitude": 80.6112
+  },
+  {
+    "id": 331,
+    "code": "WARA",
+    "name": "Warakapola",
+    "latitude": 7.3001,
+    "longitude": 80.2766
+  },
+  {
+    "id": 332,
+    "code": "WATA",
+    "name": "Watagama",
+    "latitude": 7.3156,
+    "longitude": 80.2547
+  },
+  {
+    "id": 333,
+    "code": "WATT",
+    "name": "Wattala",
+    "latitude": 7.0003,
+    "longitude": 79.9459
+  },
+  {
+    "id": 334,
+    "code": "WEDU",
+    "name": "Wedua",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": 335,
+    "code": "WEER",
+    "name": "Weeraketiya",
+    "latitude": 5.9410,
+    "longitude": 80.5911
+  },
+  {
+    "id": 336,
+    "code": "WELI",
+    "name": "Weligama",
+    "latitude": 5.9734,
+    "longitude": 80.4360
+  },
+  {
+    "id": 337,
+    "code": "WELI",
+    "name": "Welikanda",
+    "latitude": 7.4458,
+    "longitude": 81.0274
+  },
+  {
+    "id": 338,
+    "code": "WELM",
+    "name": "Welimada",
+    "latitude": 6.9497,
+    "longitude": 81.0797
+  },
+  {
+    "id": 339,
+    "code": "WELW",
+    "name": "Weliweriya",
+    "latitude": 7.0463,
+    "longitude": 79.9731
+  },
+  {
+    "id": 340,
+    "code": "WELL",
+    "name": "Wellampitiya",
+    "latitude": 6.9356,
+    "longitude": 79.9103
+  },
+  {
+    "id": 341,
+    "code": "WELL",
+    "name": "Wellawaya",
+    "latitude": 6.5656,
+    "longitude": 81.0225
+  },
+  {
+    "id": 342,
+    "code": "WENN",
+    "name": "Wennappuwa",
+    "latitude": 7.4793,
+    "longitude": 79.8991
+  },
+  {
+    "id": 343,
+    "code": "WEYA",
+    "name": "Weyangoda",
+    "latitude": 7.1079,
+    "longitude": 79.9930
+  },
+  {
+    "id": 344,
+    "code": "YAKK",
+    "name": "Yakkala",
+    "latitude": 7.0184,
+    "longitude": 80.0702
+  },
+  {
+    "id": 345,
+    "code": "YAPA",
+    "name": "Yapahuwa",
+    "latitude": 7.4744,
+    "longitude": 79.9025
+  },
+  {
+    "id": 346,
+    "code": "YATI",
+    "name": "Yatiyanthota",
+    "latitude": 6.9097,
+    "longitude": 80.6153
+  }
+]
+
+
+
+

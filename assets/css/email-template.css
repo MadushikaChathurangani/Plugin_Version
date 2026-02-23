@@ -1,0 +1,206 @@
+/* email-content section*/
+.tm-email-content {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f5f5f5;
+    color: #0000;
+    padding: 40px;
+    border-radius: 15px;
+
+}
+
+/*email-header-image*/
+.tm-email-header-image {
+    margin: 0px auto;
+    max-width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/*email-header section*/
+.tm-email-header h1 {
+    color: black;
+    margin-top: 15px;
+    font-size: 30px;
+}
+
+.tm-email-header h1 {
+    margin: 0;
+}
+
+.tm-email-message p {
+    color: black;
+    padding-top: 5px;
+    font-size: 15px;
+}
+
+
+/*email-section*/
+.tm-email-section {
+    color: black;
+    font-size: 20px;
+}
+
+.tm-email-greeting p {
+    font-size: 15px;
+    color: black;
+    padding-top: 10px;
+}
+
+/* .tm-email-details h5 {
+    padding-top: 20px;
+    padding-left: 25px;
+} */
+
+.tm-email-details {
+    background-color: #fff;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+
+.tm-email-table {
+    max-width: 100%;
+    /* text-align: center; */
+    padding: 0px 20px;
+}
+
+.tm-tour-customer-details {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tm-tour-customer-details td {
+    padding: 8px 8px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+    color: #7f8c8d;
+    border-width: 95%;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+.tm-tour-customer-details .tm-aling-right {
+    text-align: right;
+    font-weight: bold;
+}
+
+.tm-additional-not-details {
+    border-bottom: 1px solid #dddddd;
+    width: 550px;
+
+}
+
+.tm-email-closing {
+    padding-top: 10px;
+    color: black;
+    font-size: 15px;
+    line-height: 45%;
+}
+
+/*tour-link-table*/
+.tm-tour-link-table a:hover {
+    background-color: aqua;
+}
+
+/*contact-section*/
+.tm-contact-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px;
+}
+
+.tm-contact-section .tm-email,
+.tm-phone {
+    flex: 1;
+    background-color: white;
+    color: black;
+    width: 50%;
+    margin: 15px;
+    padding: 5px;
+}
+
+
+/*footer section*/
+.tm-email-footer {
+    /* background-color: #ecf0f1; */
+    padding: 0px;
+    text-align: center;
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+.tm-contact-section .tm-email {
+    border-bottom-right-radius: 80px;
+    border-top-left-radius: 80px;
+    font-family: cursive;
+    font-size: 15px;
+    padding-left: 45px;
+}
+
+.tm-contact-section .tm-phone {
+    border-bottom-left-radius: 80px;
+    border-top-right-radius: 80px;
+    text-align: right;
+    font-family: cursive;
+    font-size: 15px;
+    padding-right: 45px;
+}
+
+@media only screen and (max-width: 600px) {
+    .tm-contact-section .tm-email {
+        border-bottom-right-radius: 50px;
+        border-top-left-radius: 50px;
+        font-family: cursive;
+        font-size: 12px;
+        padding-left: 15px;
+    }
+
+    .tm-contact-section .tm-phone {
+        border-bottom-left-radius: 50px;
+        border-top-right-radius: 50px;
+        text-align: right;
+        font-family: cursive;
+        font-size: 12px;
+        padding-right: 15px;
+    }
+
+    .tm-email-message p {
+        font-size: 14px;
+    }
+
+    .tm-email-closing {
+        font-size: 14px;
+    }
+
+    .tm-tour-customer-details td {
+        font-size: 15px;
+    }
+}
+
+.tm_payment_method_checked {
+    margin-top: 25px;
+    text-align: right;
+    font-weight: bold;
+
+}
+
+.tm_payment_method_checked a {
+    background: #00bcd4;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 12px 30px;
+}
+
+/* .tm-email-message p{
+        font-size: 14px;
+    }
+    .tm-email-closing p{
+        font-size: 14px;
+    }
+
+    .tm-tour-customer-details td {
+        font-size: 15px;
+    } */

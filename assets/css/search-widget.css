@@ -1,0 +1,206 @@
+/**
+ * main
+ */
+#hotel-search-form input {
+    border: none;
+}
+
+#hotel-search-form input:active,
+#hotel-search-form input:focus {
+    border: none;
+    outline: none;
+}
+
+/**
+ * Datepicker
+ */
+.ui-datepicker {
+    padding: 15px !important;
+    width: 24em !important;
+    border: none !important;
+    box-shadow: rgba(0, 0, 0, 0.09) 0 12px 15px 0 !important;
+    border-radius: 5px !important;
+}
+
+.ui-datepicker-header {
+    border: 0 !important;
+    background-color: #e5f2f2 !important;
+    padding: 0.6em 0 !important;
+}
+
+.ui-datepicker .ui-datepicker-prev,
+.ui-datepicker-next {
+    color: #00807f !important;
+}
+
+.ui-datepicker-next-hover,
+.ui-datepicker-prev-hover {
+    background: none !important;
+    border: none !important;
+}
+
+.ui-state-default {
+    border: none !important;
+    background: none !important;
+    margin: 3px !important;
+    /* padding: 5px !important; */
+}
+
+.ui-datepicker td {
+    font-size: 0.8rem !important;
+}
+
+.ui-datepicker td a {
+    text-align: center !important;
+}
+
+.ui-datepicker-month,
+.ui-datepicker-year {
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+}
+
+.ui-datepicker th {
+    font-size: 0.8rem !important;
+    font-weight: normal !important;
+}
+
+.ui-state-hover {
+    background-color: #e5f2f2 !important;
+    color: #00807f !important;
+    border-radius: 5px !important;
+}
+
+.ui-state-default.ui-state-active {
+    background-color: #e5f2f2 !important;
+    color: #00807f !important;
+    border-radius: 5px !important;
+}
+
+.ui-datepicker .ui-datepicker-next span,
+.ui-datepicker .ui-datepicker-prev span {
+    margin-top: -1px !important;
+}
+
+div#ui-datepicker-div {
+    width: 250px !important;
+}
+
+
+/**
+ * Destination Dropdown Styles
+ */
+.select2-container--default .select2-selection--single {
+    border: none !important;
+    outline: none !important;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+    border: none !important;
+    outline: none !important;
+}
+
+.select2-dropdown {
+    border: none !important;
+    box-shadow: rgba(0, 0, 0, 0.09) 0 12px 15px 0 !important;
+    top: -32px !important;
+    box-shadow: none !important;
+}
+
+.select2-results__group {
+    color: #99a1af !important;
+    font-weight: normal !important;
+    font-size: 0.8rem !important;
+}
+
+.select2-container--default .select2-results__option .select2-results__option:hover {
+    background-color: #e5f2f2 !important;
+    color: #051036 !important;
+}
+
+.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #e5f2f2 !important;
+    color: #051036 !important;
+}
+
+li[role="alert"] {
+    display: none !important;
+}
+
+b[role="presentation"] {
+    display: none !important;
+}
+
+.select2-container .select2-selection--single .select2-selection__rendered {
+    padding-left: 0 !important;
+}
+
+.select2-selection__placeholder,
+.select2-results__options .select2-results__options--nested li {
+    font-size: 14px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #697488 !important;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+    color: #697488 !important;
+}
+
+.dropdown-container {
+    position: relative;
+    overflow: visible !important;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    z-index: 99999;
+    background: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-height: 300px;
+    overflow-y: auto;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.dropdown-menu.active {
+    display: block !important;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+}
+
+.month-option {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.typeahead-option:hover,
+.month-option:hover {
+    background-color: #e5f2f2;
+    /* margin-left: 10px;
+    margin-right: 10px; */
+}
+
+.tour-widget input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background: none;
+}
+
+.tour-widget input:focus {
+    border: none;
+    outline: none;
+}
+
+.month-option.selected {
+    background-color: #00807f !important;
+    color: white !important;
+}

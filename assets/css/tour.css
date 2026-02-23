@@ -1,0 +1,474 @@
+/**
+ * Tour Itinerary CSS
+ */
+.itinerary-day {
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.itinerary-day:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e1e5e9;
+}
+
+.day-title {
+    color: #2c3e50;
+    margin: 0;
+    font-size: 1.3em;
+}
+
+.remove-day {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.remove-day:hover {
+    background: #c0392b;
+}
+
+.form-section {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #e1e5e9;
+}
+
+.form-section label {
+    display: block;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #dce1e6;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-section select:focus,
+.form-section textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.city-item {
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.city-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.city-number {
+    background: #3498db;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.remove-city {
+    background: #95a5a6;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.remove-city:hover {
+    background: #7f8c8d;
+}
+
+.add-city-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 14px;
+}
+
+.add-city-btn:hover {
+    background: #229954;
+}
+
+.add-city-btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+}
+
+.city-info-box {
+    background: #fff;
+    border-left: 3px solid #3498db;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+}
+
+.city-info-box strong {
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.city-info-box ul {
+    margin: 5px 0;
+    padding-left: 15px;
+}
+
+.city-info-box li {
+    margin-bottom: 3px;
+    color: #555;
+}
+
+.no-cities-message {
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+.accommodation-stars {
+    display: inline-block;
+    margin-left: 5px;
+    color: #f39c12;
+}
+
+.section-title {
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin: 0;
+}
+
+
+/**
+ * Tour Guest Details Metabox CSS
+ */
+.tour-meta-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-top: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+}
+
+.tour-meta-box h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.guest-group {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.guest-fields {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.field-group label {
+    margin-bottom: 5px;
+}
+
+.field-group input[type="number"] {
+    padding: 6px 10px;
+    font-size: 14px;
+    width: 180px;
+}
+
+.field-group .description {
+    font-size: 12px;
+    color: #666;
+    margin-top: 3px;
+}
+
+.inquiry-toggle {
+    margin-top: 20px;
+}
+
+.inquiry-toggle p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #555;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* tm_add_custom_meta_box_for_guest function css */
+/* .guest-fields {
+    padding: 5px;
+} */
+
+/* .guest-fields label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.guest-fields input[type="number"] {
+    width: 20%;
+    max-width: 20%;
+    padding: 2px;
+}
+
+.guest-fields .description {
+    font-style: italic;
+    color: #666;
+    margin-top: 4px;
+} */
+
+
+
+
+/* tm_add_custom_meta_box_for_tour function css */
+
+
+/* .day-group {
+    border-style: ridge;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.city-group {
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #535151;
+    background: white;
+}
+
+.tm-day-count h3 {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.tm-day-text {
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.tm-day-other-details {
+    padding: 10px 20px;
+}
+
+.activities-container {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #eee;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: #fdfdfd;
+}
+
+.remove-day,
+.remove-city {
+    padding: 10px 0px;
+    cursor: pointer;
+    margin-top: 10px;
+    color: #b32d2e;
+    border-style: none;
+    background: none;
+    text-decoration: underline;
+}
+
+.day-editor-container textarea {
+    width: 100%;
+    min-height: 100px;
+}
+
+.day-block {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.city-block {
+    border: 1px solid #eee;
+    padding: 10px;
+    margin: 10px 0;
+    background: #fff;
+}
+
+.day-header,
+.city-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+
+.cities-container {
+    margin: 15px 0;
+}
+
+
+
+.tm-hotel-section-trip {
+    padding: 15px 0;
+}
+
+.hotel-select,
+.city-select {
+    width: 350px
+}
+
+.tm-stay-time {
+    padding-left: 15px
+}
+
+.day-editor-container,
+.tm-hotel-editer-container {
+    background: #f6f7f7;
+
+}
+
+#add-day {
+    margin: 5px 0;
+}
+
+.activities-columns {
+    display: flex;
+    gap: 20px;
+}
+
+.activities-column {
+    flex: 1;
+}
+
+.activities-column h5 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    font-size: 13px;
+} */

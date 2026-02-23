@@ -1,0 +1,31 @@
+/**
+* Styles for admin screen
+*/
+
+/** image gallery */
+.image-gallery-meta-box-container .city_image_gallery_preview {
+    margin-top: 10px;
+}
+
+.city_image_gallery_preview .gallery-item {
+    display: inline-block;
+    position: relative;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.city_image_gallery_preview img {
+    max-width: 100px;
+    margin-right: 5px;
+}
+
+.city_image_gallery_preview span {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #c0392b;
+    color: #fff;
+    padding: 2px 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}

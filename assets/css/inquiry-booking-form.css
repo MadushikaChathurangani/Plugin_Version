@@ -1,0 +1,195 @@
+textarea {
+    height: 100px !important;
+}
+
+/* assets/css/inquiry-booking-form.css */
+
+.tm-modal-message {
+    text-align: center !important;
+}
+.tm-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.tm-badge-booking {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.tm-badge-inquiry {
+    background-color: #2196F3;
+    color: white;
+}
+
+/* Admin column styling */
+.widefat .column-form_type {
+    width: 100px;
+}
+
+.widefat .column-full_name {
+    width: 150px;
+}
+
+.widefat .column-email {
+    width: 200px;
+}
+
+.widefat .column-phone {
+    width: 120px;
+}
+
+.widefat .column-arrival_date {
+    width: 120px;
+}
+
+.widefat .column-guests {
+    width: 100px;
+}
+
+.widefat .column-total_price {
+    width: 120px;
+}
+
+
+/* Validation styles */
+.tm-validation-error {
+    transition: all 0.3s ease;
+}
+
+.border-red-500 {
+    border-color: #ef4444 !important;
+}
+
+/* Country suggestions dropdown */
+#country-suggestions {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #fdfdff;
+    margin-top: 2px;
+}
+
+#country-suggestions div {
+    transition: background-color 0.2s ease;
+    border: none;
+}
+
+#country-suggestions div:hover {
+    background-color: #e5f2f2;
+}
+
+#country-suggestions div:first-child {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+#country-suggestions div:last-child {
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+/* Form message styles */
+.tm-form-message {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading state */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Focus states for better accessibility */
+.tm-validate:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* intl-tel-input customization */
+.iti {
+    display: block !important;
+    width: 100%;
+}
+
+.iti__flag {
+    background-image: url("https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/img/flags.png");
+}
+
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+    .iti__flag {
+        background-image: url("https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/img/flags@2x.png");
+    }
+}
+
+.iti__selected-flag {
+    /* background-color: none !important; */
+    padding: 0 10px;
+    /* height: 70% !important; */
+}
+
+.iti__selected-flag:hover {
+    background-color: none !important;
+}
+
+.iti--separate-dial-code .iti__selected-flag {
+    background-color: transparent !important;
+}
+
+.iti__country-list {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.iti__country.iti__highlighted {
+    background-color: #e5f2f2 !important;
+}
+
+.iti__country.iti__highlight {
+    background-color: #e5f2f2 !important;   
+}
+
+/* Phone input specific styling */
+.tm-phone-input {
+    padding-left: 85px !important;
+}
+
+/* Error states */
+.tm-phone-input.border-red-500+.tm-validation-error {
+    margin-top: 0.25rem;
+}
+
+/* Success state */
+.tm-phone-input.border-green-500 {
+    border-color: #10b981 !important;
+}
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .grid.grid-cols-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .container.mx-auto .grid.grid-cols-2>div:first-child {
+        order: 2;
+    }
+
+    .container.mx-auto .grid.grid-cols-2>div:last-child {
+        order: 1;
+    }
+}
